@@ -1,0 +1,41 @@
+{
+  
+    "engines": {
+      "node":"22.14.0"
+    },
+  
+
+  "name": "villaura",
+  "version": "1.0.0",
+  "description": "villaura is more than just a place to stay — it's an experience crafted for comfort, elegance, and unforgettable memories.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "villaura"
+  ],
+  "author": "Manish Chandra",
+  "license": "ISC",
+  "dependencies": {
+    "cloudinary": "^1.41.3",
+    "connect": "^3.7.0",
+    "connect-flash": "^0.1.1",
+    "connect-mongo": "^4.6.0",
+    "connect-mongoose": "^0.0.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.5.0",
+    "ejs": "^3.1.10",
+    "ejs-mate": "^4.0.0",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "joi": "^17.13.3",
+    "method-override": "^3.0.0",
+    "mongoose": "^8.15.1",
+    "multer": "^2.0.0",
+    "multer-storage-cloudinary": "^4.0.0",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "passport-local-mongoose": "^8.0.0"
+  }
+}

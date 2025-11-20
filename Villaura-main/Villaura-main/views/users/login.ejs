@@ -1,0 +1,37 @@
+<% layout("/layouts/boilerplate") -%>
+
+<div class="row">
+    <h4 class="edit-h4  offset-5">Login to Villaura</h4>
+    <div class="col-6 offset-3">
+
+         <form action="/login" method="POST"   novalidate class="needs-validation" >
+            <div class="mb-3 ">
+                 <label for="username" class="form-label"><b>Username</b></label>
+             <input type="text" name="username"   class="form-control" required > 
+                <div class="invalid-feedback">
+                    Plz enter Username
+                </div>
+            </div>
+
+            <!-- <div class="mb-3 ">
+                 <label for="email" class="form-label"><b>Email</b></label>
+                 <input type="email" name="email"   class="form-control" required > 
+                 <div class="invalid-feedback">
+                    plz enter your email
+                </div>
+            </div> -->
+
+                <div class="mb-3 ">
+                     <label for="password" class="form-label"><b>Password</b></label>
+                 <input type="password" name="password"   class="form-control" required > 
+                 <div class="invalid-feedback">
+                        Plz enter password
+                    </div>
+
+                    </div>
+                    <button class="btn edit-btn  ">Sign Up </button>
+            </div>
+
+         </form>
+    </div> 
+</div>
